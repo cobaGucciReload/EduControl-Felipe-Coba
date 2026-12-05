@@ -319,8 +319,54 @@
     .coming-soon h2 { margin: 0; color: #263246; font-size: 16px; }
     .coming-soon p { max-width: 330px; margin: 8px 0 0; color: #8994a2; font-size: 12px; line-height: 1.6; }
 
+    .module-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 18px 20px; border-bottom: 1px solid #f0f2f6; }
+    .search-field { position: relative; width: min(100%, 340px); }
+    .search-field svg { position: absolute; top: 50%; left: 12px; width: 16px; height: 16px; color: #9aa4b2; transform: translateY(-50%); pointer-events: none; }
+    .search-input, .form-input { width: 100%; min-height: 40px; padding: 0 12px; border: 1px solid #e6eaf1; border-radius: 9px; outline: none; color: #344154; background: #fff; font: inherit; font-size: 12px; transition: border-color .18s ease, box-shadow .18s ease; }
+    .search-input { padding-left: 37px; }
+    .search-input:focus, .form-input:focus, .grade-input:focus { border-color: #8da6ff; box-shadow: 0 0 0 3px rgba(71,117,245,.11); }
+    .primary-button { display: inline-flex; min-height: 40px; align-items: center; justify-content: center; gap: 8px; padding: 0 14px; border: 0; border-radius: 9px; color: #fff; background: linear-gradient(110deg, #4775f5, #7358e9); box-shadow: 0 5px 13px rgba(78,100,219,.18); cursor: pointer; font-size: 11px; font-weight: 680; white-space: nowrap; transition: filter .18s ease, transform .18s ease; }
+    .primary-button:hover { filter: brightness(1.05); }
+    .primary-button:active { transform: scale(.98); }
+    .primary-button svg { width: 16px; height: 16px; }
+    .table-wrap { overflow-x: auto; }
+    .data-table { width: 100%; border-collapse: collapse; text-align: left; }
+    .data-table th { padding: 12px 19px; color: #929cab; background: #fbfcfe; font-size: 9px; font-weight: 750; letter-spacing: .65px; text-transform: uppercase; white-space: nowrap; }
+    .data-table td { padding: 13px 19px; border-top: 1px solid #f0f2f6; color: #4a5668; font-size: 11px; white-space: nowrap; }
+    .data-table tbody tr { transition: background .15s ease; }
+    .data-table tbody tr:hover { background: #fbfcff; }
+    .student-cell { display: flex; align-items: center; gap: 10px; color: #273244; font-weight: 650; }
+    .student-avatar { display: grid; width: 35px; height: 35px; flex: 0 0 auto; place-items: center; border-radius: 50%; color: #fff; font-size: 12px; font-weight: 750; }
+    .grade-pill { display: inline-flex; min-width: 32px; justify-content: center; padding: 5px 8px; border-radius: 7px; color: #5b65c9; background: #f0f0ff; font-size: 10px; font-weight: 650; }
+    .average-badge { display: inline-flex; min-width: 48px; justify-content: center; padding: 6px 9px; border-radius: 7px; font-size: 10px; font-weight: 750; }
+    .average-high { color: #11835e; background: #e7f8f1; }
+    .average-medium { color: #a56a0b; background: #fff4dc; }
+    .average-low { color: #c44747; background: #ffebeb; }
+    .average-empty { color: #929cab; background: #f1f3f6; }
+    .delete-button { display: grid; width: 31px; height: 31px; place-items: center; border: 0; border-radius: 8px; color: #a1aab7; background: transparent; cursor: pointer; transition: color .18s ease, background .18s ease; }
+    .delete-button:hover { color: #d34b54; background: #fff0f0; }
+    .delete-button svg { width: 16px; height: 16px; }
+    .empty-state { padding: 35px 20px !important; color: #929cab !important; text-align: center; }
+    .grades-table { min-width: 740px; }
+    .grades-table th:not(:first-child), .grades-table td:not(:first-child) { text-align: center; }
+    .grade-input { width: 72px; height: 36px; padding: 0 8px; border: 1px solid #e6eaf1; border-radius: 8px; outline: none; color: #344154; background: #fff; font: inherit; font-size: 11px; text-align: center; transition: border-color .18s ease, box-shadow .18s ease; }
+    .grade-input[aria-invalid="true"] { border-color: #e46c6c; background: #fff9f9; }
+    .module-note { margin: 13px 19px 16px; color: #929cab; font-size: 10px; line-height: 1.5; }
+    .storage-alert { padding: 11px 14px; margin: 0 0 14px; border: 1px solid #f3d0a6; border-radius: 9px; color: #875319; background: #fff8ec; font-size: 11px; }
+    .student-dialog { width: min(100% - 32px, 430px); padding: 0; border: 0; border-radius: 15px; color: var(--ink); background: #fff; box-shadow: 0 22px 70px rgba(18,28,47,.24); }
+    .student-dialog::backdrop { background: rgba(17,24,39,.48); backdrop-filter: blur(2px); }
+    .dialog-content { padding: 23px; }
+    .dialog-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 19px; }
+    .dialog-heading h2 { margin: 0; color: #273244; font-size: 17px; }
+    .dialog-heading p { margin: 6px 0 0; color: #929cab; font-size: 11px; }
+    .dialog-close { display: grid; width: 30px; height: 30px; place-items: center; border: 0; border-radius: 8px; color: #7e8998; background: #f4f6f9; cursor: pointer; font-size: 18px; }
+    .form-fields { display: grid; gap: 14px; }
+    .form-field label { display: block; margin-bottom: 6px; color: #566174; font-size: 10px; font-weight: 680; }
+    .dialog-actions { display: flex; justify-content: flex-end; gap: 9px; margin-top: 21px; }
+    .secondary-button { min-height: 39px; padding: 0 13px; border: 1px solid #e6eaf1; border-radius: 9px; color: #657185; background: #fff; cursor: pointer; font-size: 11px; font-weight: 620; }
+    .nav-link:focus-visible, .menu-toggle:focus-visible, .primary-button:focus-visible, .delete-button:focus-visible, .secondary-button:focus-visible, .dialog-close:focus-visible { outline: 3px solid #aebeff; outline-offset: 3px; }
+
     .mobile-brand, .menu-toggle { display: none; }
-    .nav-link:focus-visible, .menu-toggle:focus-visible { outline: 3px solid #aebeff; outline-offset: 3px; }
 
     @media (max-width: 980px) {
       .sidebar { width: 218px; }
@@ -359,6 +405,12 @@
       .bar-name { font-size: 8px; }
       .chart-footer { flex-wrap: wrap; padding-left: 0; font-size: 9px; }
       .footer-period { width: 100%; margin-left: 0; }
+      .module-toolbar { align-items: stretch; flex-direction: column; padding: 15px; }
+      .search-field { width: 100%; }
+      .module-toolbar .primary-button { align-self: flex-start; }
+      .data-table th, .data-table td { padding-right: 13px; padding-left: 13px; }
+      .student-dialog { width: calc(100% - 24px); }
+      .dialog-content { padding: 19px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -449,11 +501,43 @@
     </main>
   </div>
 
+  <dialog class="student-dialog" id="studentDialog" aria-labelledby="studentDialogTitle">
+    <form class="dialog-content" id="studentForm">
+      <div class="dialog-heading">
+        <div><h2 id="studentDialogTitle">Agregar alumno</h2><p>Completa los datos para registrarlo.</p></div>
+        <button class="dialog-close" id="closeStudentDialog" type="button" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="form-fields">
+        <div class="form-field"><label for="studentName">Nombre completo</label><input class="form-input" id="studentName" name="name" type="text" maxlength="80" autocomplete="name" required></div>
+        <div class="form-field"><label for="studentGrade">Grado</label><input class="form-input" id="studentGrade" name="grade" type="text" maxlength="20" placeholder="Ej. 1°" required></div>
+        <div class="form-field"><label for="studentGroup">Grupo</label><input class="form-input" id="studentGroup" name="group" type="text" maxlength="20" placeholder="Ej. A" required></div>
+      </div>
+      <div class="dialog-actions"><button class="secondary-button" id="cancelStudent" type="button">Cancelar</button><button class="primary-button" type="submit">Guardar alumno</button></div>
+    </form>
+  </dialog>
+
   <script>
     (() => {
       "use strict";
 
       const STORAGE_KEY = "educontrol.dashboard.v1";
+      const STUDENTS_STORAGE_KEY = "educontrol.students.v1";
+      const studentColors = ["#6685ed", "#ed8d65", "#52b89b", "#9a72df", "#e0a544", "#4ea8c7", "#d66f9a", "#78945a"];
+      const sampleStudents = [
+        { id: "yuc-1", name: "María Fernanda Pech", grade: "1°", group: "A", scores: { math: 8.5, spanish: 9.2, history: 8.8 } },
+        { id: "yuc-2", name: "José Emiliano Canul", grade: "1°", group: "A", scores: { math: 7.8, spanish: 8.6, history: 8.1 } },
+        { id: "yuc-3", name: "Ximena del Rosario May", grade: "1°", group: "B", scores: { math: 9.4, spanish: 9.1, history: 9.6 } },
+        { id: "yuc-4", name: "Diego Alejandro Cocom", grade: "2°", group: "A", scores: { math: 6.8, spanish: 7.5, history: 7.2 } },
+        { id: "yuc-5", name: "Itzel Guadalupe Dzul", grade: "2°", group: "A", scores: { math: 8.9, spanish: 9.5, history: 9.0 } },
+        { id: "yuc-6", name: "Santiago Uc Chan", grade: "2°", group: "B", scores: { math: 5.5, spanish: 6.2, history: 5.8 } },
+        { id: "yuc-7", name: "Camila Alejandra Ek", grade: "3°", group: "A", scores: { math: 8.1, spanish: 8.7, history: 8.4 } },
+        { id: "yuc-8", name: "Luis Ángel Poot", grade: "3°", group: "B", scores: { math: 7.2, spanish: 8.0, history: 7.6 } }
+      ];
+      const subjects = [
+        { key: "math", name: "Matemáticas" },
+        { key: "spanish", name: "Español" },
+        { key: "history", name: "Historia" }
+      ];
       const sampleData = {
         students: 248,
         average: 8.7,
@@ -504,7 +588,78 @@
         return sampleData;
       }
 
+      function isValidStudents(value) {
+        return Array.isArray(value) && value.every(student =>
+          student && typeof student.id === "string" && typeof student.name === "string" &&
+          typeof student.grade === "string" && typeof student.group === "string" &&
+          student.scores && subjects.every(subject => {
+            const score = student.scores[subject.key];
+            return score === null || (Number.isFinite(score) && score >= 0 && score <= 10);
+          })
+        );
+      }
+
+      function loadStudents() {
+        try {
+          const saved = localStorage.getItem(STUDENTS_STORAGE_KEY);
+          if (saved !== null) {
+            const parsed = JSON.parse(saved);
+            if (isValidStudents(parsed)) return parsed;
+            console.warn("Los alumnos guardados de EduControl no son válidos; se usarán los datos de ejemplo.");
+          }
+          localStorage.setItem(STUDENTS_STORAGE_KEY, JSON.stringify(sampleStudents));
+        } catch (error) {
+          console.error("No se pudieron leer o guardar los alumnos de EduControl en localStorage.", error);
+        }
+        return sampleStudents.map(student => ({ ...student, scores: { ...student.scores } }));
+      }
+
+      function saveStudents() {
+        try {
+          localStorage.setItem(STUDENTS_STORAGE_KEY, JSON.stringify(students));
+          return true;
+        } catch (error) {
+          console.error("No se pudieron guardar los cambios de alumnos en localStorage.", error);
+          showStorageAlert();
+          return false;
+        }
+      }
+
+      function showStorageAlert() {
+        let alert = pageContent.querySelector(".storage-alert");
+        if (!alert) {
+          alert = document.createElement("div");
+          alert.className = "storage-alert";
+          alert.setAttribute("role", "alert");
+          alert.textContent = "No se pudieron guardar los cambios. Revisa la configuración de almacenamiento de tu navegador.";
+          pageContent.prepend(alert);
+        }
+      }
+
+      function escapeHTML(value) {
+        return String(value).replace(/[&<>"']/g, character => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+        })[character]);
+      }
+
+      function getAverage(student) {
+        const scores = subjects.map(subject => student.scores[subject.key]).filter(score => score !== null && Number.isFinite(score));
+        return scores.length ? scores.reduce((sum, score) => sum + score, 0) / scores.length : null;
+      }
+
+      function averageClass(average) {
+        if (average === null) return "average-empty";
+        if (average >= 8) return "average-high";
+        if (average >= 6) return "average-medium";
+        return "average-low";
+      }
+
+      function formatAverage(average) {
+        return average === null ? "—" : average.toFixed(1);
+      }
+
       const data = loadData();
+      const students = loadStudents();
       const statsGrid = document.getElementById("statsGrid");
       const chart = document.getElementById("chart");
 
@@ -569,6 +724,114 @@
       const sidebar = document.getElementById("sidebar");
       const menuToggle = document.getElementById("menuToggle");
 
+      function renderStudents() {
+        pageContent.innerHTML = `
+          <div class="page-heading"><div><div class="eyebrow">Gestión escolar</div><h1>Alumnos</h1><p class="subtitle">Consulta y administra el registro de estudiantes.</p></div></div>
+          <section class="panel" aria-label="Lista de alumnos">
+            <div class="module-toolbar">
+              <label class="search-field"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input class="search-input" id="studentSearch" type="search" placeholder="Buscar alumno por nombre..." aria-label="Buscar alumno por nombre"></label>
+              <button class="primary-button" id="addStudentButton" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Agregar Alumno</button>
+            </div>
+            <div class="table-wrap"><table class="data-table"><thead><tr><th>Foto</th><th>Nombre</th><th>Grado</th><th>Grupo</th><th>Promedio</th><th aria-label="Acciones"></th></tr></thead><tbody id="studentsTableBody"></tbody></table></div>
+            <p class="module-note" id="studentCount" aria-live="polite"></p>
+          </section>`;
+
+        const tbody = document.getElementById("studentsTableBody");
+        const search = document.getElementById("studentSearch");
+        function paintRows() {
+          const query = search.value.trim().toLocaleLowerCase("es-MX");
+          const filtered = students.filter(student => student.name.toLocaleLowerCase("es-MX").includes(query));
+          tbody.innerHTML = filtered.length ? filtered.map(student => {
+            const index = students.indexOf(student);
+            const initial = student.name.charAt(0).toLocaleUpperCase("es-MX");
+            const average = getAverage(student);
+            return `<tr>
+              <td><span class="student-avatar" style="background:${studentColors[index % studentColors.length]}" aria-label="Inicial ${escapeHTML(initial)}">${escapeHTML(initial)}</span></td>
+              <td><span class="student-cell">${escapeHTML(student.name)}</span></td>
+              <td><span class="grade-pill">${escapeHTML(student.grade)}</span></td>
+              <td>${escapeHTML(student.group)}</td>
+              <td><span class="average-badge ${averageClass(average)}">${formatAverage(average)}</span></td>
+              <td><button class="delete-button" type="button" data-delete-student="${escapeHTML(student.id)}" aria-label="Eliminar a ${escapeHTML(student.name)}" title="Eliminar alumno"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M5.5 7l1 13h11l1-13M9 7V4h6v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td>
+            </tr>`;
+          }).join("") : '<tr><td class="empty-state" colspan="6">No se encontraron alumnos con ese nombre.</td></tr>';
+          document.getElementById("studentCount").textContent = `${filtered.length} de ${students.length} alumno${students.length === 1 ? "" : "s"}`;
+        }
+        paintRows();
+        search.addEventListener("input", paintRows);
+        document.getElementById("addStudentButton").addEventListener("click", () => {
+          document.getElementById("studentForm").reset();
+          document.getElementById("studentDialog").showModal();
+          document.getElementById("studentName").focus();
+        });
+        tbody.addEventListener("click", event => {
+          const button = event.target.closest("[data-delete-student]");
+          if (!button) return;
+          const index = students.findIndex(student => student.id === button.dataset.deleteStudent);
+          if (index < 0) return;
+          students.splice(index, 1);
+          saveStudents();
+          paintRows();
+        });
+      }
+
+      function renderGrades() {
+        pageContent.innerHTML = `
+          <div class="page-heading"><div><div class="eyebrow">Rendimiento académico</div><h1>Calificaciones</h1><p class="subtitle">Registra las notas de cada materia y consulta el promedio automáticamente.</p></div></div>
+          <section class="panel" aria-label="Calificaciones por alumno">
+            <div class="table-wrap"><table class="data-table grades-table"><thead><tr><th>Alumno</th><th>Matemáticas</th><th>Español</th><th>Historia</th><th>Promedio</th></tr></thead><tbody id="gradesTableBody"></tbody></table></div>
+            <p class="module-note">Ingresa calificaciones de 0 a 10. Los cambios se guardan automáticamente. Promedio: <strong style="color:#11835e">verde ≥ 8</strong>, <strong style="color:#a56a0b">amarillo ≥ 6</strong>, <strong style="color:#c44747">rojo &lt; 6</strong>.</p>
+          </section>`;
+        const tbody = document.getElementById("gradesTableBody");
+        tbody.innerHTML = students.length ? students.map((student, index) => {
+          const average = getAverage(student);
+          const inputs = subjects.map(subject => {
+            const score = student.scores[subject.key];
+            return `<td><input class="grade-input" type="number" min="0" max="10" step="0.1" inputmode="decimal" aria-label="${subject.name} para ${escapeHTML(student.name)}" data-student-id="${escapeHTML(student.id)}" data-subject="${subject.key}" value="${score === null ? "" : score}" placeholder="—"></td>`;
+          }).join("");
+          const initial = student.name.charAt(0).toLocaleUpperCase("es-MX");
+          return `<tr><td><span class="student-cell"><span class="student-avatar" style="width:30px;height:30px;background:${studentColors[index % studentColors.length]}" aria-hidden="true">${escapeHTML(initial)}</span>${escapeHTML(student.name)}</span></td>${inputs}<td><span class="average-badge ${averageClass(average)}" data-average-for="${escapeHTML(student.id)}">${formatAverage(average)}</span></td></tr>`;
+        }).join("") : '<tr><td class="empty-state" colspan="5">Agrega alumnos para comenzar a registrar calificaciones.</td></tr>';
+        tbody.addEventListener("input", event => {
+          const input = event.target.closest(".grade-input");
+          if (!input) return;
+          const value = input.value === "" ? null : Number(input.value);
+          if (value !== null && (!Number.isFinite(value) || value < 0 || value > 10)) {
+            input.setAttribute("aria-invalid", "true");
+            return;
+          }
+          input.removeAttribute("aria-invalid");
+          const student = students.find(item => item.id === input.dataset.studentId);
+          if (!student) return;
+          student.scores[input.dataset.subject] = value;
+          const average = getAverage(student);
+          const badge = Array.from(tbody.querySelectorAll("[data-average-for]")).find(item => item.dataset.averageFor === student.id);
+          badge.textContent = formatAverage(average);
+          badge.className = `average-badge ${averageClass(average)}`;
+          saveStudents();
+        });
+      }
+
+      const studentDialog = document.getElementById("studentDialog");
+      document.getElementById("studentForm").addEventListener("submit", event => {
+        event.preventDefault();
+        const formData = new FormData(event.currentTarget);
+        const name = String(formData.get("name")).trim();
+        const grade = String(formData.get("grade")).trim();
+        const group = String(formData.get("group")).trim();
+        if (!name || !grade || !group) return;
+        students.push({
+          id: `student-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+          name, grade, group,
+          scores: { math: null, spanish: null, history: null }
+        });
+        const saved = saveStudents();
+        studentDialog.close();
+        if (document.querySelector('.nav-link[data-page="Alumnos"]').classList.contains("active")) renderStudents();
+        if (!saved) showStorageAlert();
+      });
+      document.getElementById("closeStudentDialog").addEventListener("click", () => studentDialog.close());
+      document.getElementById("cancelStudent").addEventListener("click", () => studentDialog.close());
+
       document.querySelectorAll(".nav-link").forEach(button => {
         button.addEventListener("click", () => {
           const page = button.dataset.page;
@@ -580,6 +843,10 @@
           breadcrumbCurrent.textContent = page;
           if (page === "Dashboard") {
             pageContent.innerHTML = defaultContent;
+          } else if (page === "Alumnos") {
+            renderStudents();
+          } else if (page === "Calificaciones") {
+            renderGrades();
           } else {
             const moduleIcons = { Alumnos: icons.students, Calificaciones: icons.average, Asistencia: icons.attendance };
             pageContent.innerHTML = `
