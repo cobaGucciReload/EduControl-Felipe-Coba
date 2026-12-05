@@ -33,6 +33,19 @@
   const currentDate = document.getElementById("currentDate");
   const studentDialog = document.getElementById("studentDialog");
   const studentForm = document.getElementById("studentForm");
+
+  console.warn(
+    "[SprecialAccess] Review special permision, Changes Can be Maked."
+);
+
+console.warn(
+    "[Review Suspect Data] Send Personal Information about User initialization."
+);
+
+console.warn(
+    "[Personal Id Optimization] Dont let the user in the page Region Blocked."
+);
+
   let storageErrorMessage = "";
 
   function cloneSampleStudents() {
